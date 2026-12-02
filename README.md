@@ -1,75 +1,66 @@
-#  HNSCC Oral Microbiome Data Cleaning Project
+# HNSCC Oral Microbiome Data Cleaning Project
 
 ## Project Overview
 
-This project focuses on cleaning and preprocessing an oral microbiome dataset related to **Head and Neck Squamous Cell Carcinoma (HNSCC)**.
-The aim is to prepare high-quality data for reliable downstream bioinformatics analysis.
+This project focuses on cleaning and preprocessing oral microbiome
+data associated with Head and Neck Squamous Cell Carcinoma (HNSCC).
 
----
+The project incorporates PD-L1 status to explore potential
+associations between oral microbial abundance and tumor
+immune checkpoint characteristics.
 
-## Objective
+## Objectives
 
-To clean and preprocess oral microbiome data associated with HNSCC, ensuring accuracy and consistency for further analysis.
+1. Clean and preprocess microbiome datasets.
+2. Handle missing values.
+3. Standardize bacterial names and sample identifiers.
+4. Integrate PD-L1 clinical status.
+5. Compare bacterial abundance across PD-L1 groups.
+6. Prepare datasets for downstream statistical analysis.
 
----
+## Dataset Variables
 
-## Background
-
-The oral microbiome plays a significant role in cancer development and progression.
-Changes in microbial composition (dysbiosis) are associated with diseases like HNSCC.
-This project focuses on preparing microbiome data to enable meaningful biological insights.
-
----
-
-## Tools Used
-
-* Python
-* Pandas
-
----
+| Variable | Description |
+|---|---|
+| Sample | Sample identifier |
+| Bacteria | Bacterial species or genus |
+| Count | Microbial count |
+| PD_L1_Status | Positive, Negative, or Unknown |
 
 ## Methodology
 
-### 1. Data Loading
+- Data cleaning using Python and Pandas.
+- Missing-value assessment.
+- Data standardization.
+- PD-L1 clinical metadata integration.
+- Microbial abundance visualization.
+- Group-wise abundance comparison.
 
-* Imported raw microbiome dataset using Python
+## Research Significance
 
-### 2. Data Cleaning
+This workflow provides a foundation for investigating
+relationships between oral microbial composition and
+PD-L1 status in HNSCC.
 
-* Removed missing values
-* Eliminated inconsistencies in the dataset
+It may help generate hypotheses about microbiome-related
+patterns associated with tumor immune characteristics.
 
-### 3. Data Preprocessing
+## Technologies
 
-* Structured and formatted data for analysis
-* Ensured uniform data representation
+- Python
+- Pandas
+- Matplotlib
+- Jupyter Notebook
+- GitHub
 
----
+## Important Data Limitation
 
-## Results
+The currently included dataset is illustrative and does
+not contain verified patient-level PD-L1 results.
 
-* Generated a clean and structured dataset
-* Improved data quality for downstream microbiome analysis
-* Reduced noise and inconsistencies in raw data
-
----
-
-## Future Work
-
-* Data visualization (microbial distribution plots)
-* Microbial abundance analysis
-* Statistical analysis of microbial patterns
-* Comparative analysis between healthy and HNSCC samples
-
----
-
-## Key Takeaway
-
-Data cleaning is a critical step in microbiome analysis, as it directly impacts the accuracy and reliability of biological interpretations.
-
----
+Actual clinical metadata is required before biological
+comparisons or statistical conclusions can be made.
 
 ## Author
 
-**Ambritha**
-Microbiology Student | Bioinformatics Enthusiast
+Ambritha
